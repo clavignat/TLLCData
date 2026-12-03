@@ -1460,6 +1460,9 @@ Monsters/Monster_blipsqueak_bio=<ref>WublinStatueBio
 Monsters/Monster_blipsqueak_awake=<ref>Monsters/Monster_blipsqueak
 Monsters/Monster_blipsqueak_awake_bio=Blipsqueak bio
 
+Monsters/Monster_gob=Gob
+Monsters/Monster_gob_bio=Gob bio
+
 #BAY#
 
 Monsters/Monster_jawewolf=Jawewolf
