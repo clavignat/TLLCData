@@ -75,8 +75,6 @@ Monsters/Monster_trox diamonds=70 water@earth@cold 43200 25 coins=1@72@coins=260
 Monsters/Monster_knucklehead diamonds=550 faerie@light 36000 50 coins=1@72@coins=200 Magical knucklehead,knucklehead 6 0
 Monsters/Monster_knucklehead_meduza diamonds=10 faerie@light 36000 50 coins=1@72@coins=200 Magical kuncklehead,kuncklehead 6 0
 
-Monsters/Monster_shrubb diamonds=150 plant@rock 28800 3 coins=1@72@coins=210 Natural shrubb,shrubb 4 0
-
 Monsters/Monster_potbelly_young coins=250 plant 300 1 coins=1@120@coins=60 Natural potbelly,potbelly_young 2 0
 Monsters/Monster_toejammer_young coins=250 water 300 1 coins=1@120@coins=60 Natural toejammer_young,toejammer_young 0 0
 Monsters/Monster_tweedle_young coins=300 air 300 1 coins=1@120@coins=60 Natural tweedle_young,tweedle_young 0 0
@@ -102,7 +100,6 @@ Monsters/Monster_bridgit_young diamonds=600 faerie@earth@fire 64800 7 coins=8@60
 Monsters/Monster_frondley_young diamonds=750 faerie@psychic@light 64800 7 coins=8@60@coins=260 Magical frondley,frondley_young 4 0
 Monsters/Monster_gloptic_young diamonds=1000 psychic@water@fire@plant 100800 10 coins=10@60@coins=400 Magical gloptic,gloptic_young 4 0
 Monsters/Monster_drummidary_young diamonds=1500 fire@plant@cold@air@earth 130800 10 coins=15@60@coins=700 Natural drummidary,drummidary_young 4 0
-Monsters/Monster_shrubb_young diamonds=150 plant@rock 28800 3 coins=1@80@coins=100 Natural shrubb_young,shrubb_young 4 0
 
 Monsters/Monster_gloptic diamonds=1000 psychic@water@fire@plant 115200 30 coins=15@60@coins=25207 Magical gloptic,gloptic 0 0
 
@@ -488,7 +485,7 @@ Monsters/Monster_koodahcane_rare diamonds=410 water-o@candy 32400 16 coins=7@60@
 Monsters/Monster_claramel_rare diamonds=520 candy@water-o@fire-o 57600 5 coins=11@60@coins=7320 Lost-r claramel_rare,claramel_rare 0 0
 Monsters/Monster_dandidoo_rare diamonds=160 air@plant 28800 15 coins=1@80@coins=90 Natural-r dandidoo_rare,dandidoo_rare 4 0
 
-Monsters/Monster_cranile diamonds=240 cold@bone 28800 15 coins=1@80@coins=90 Lost cranile,cranile 4 0
+Monsters/Monster_cranile diamonds=240 cold@bone 28800 15 coins=1@80@coins=90 Magical cranile,cranile 4 0
 Monsters/Monster_synthfly diamonds=430 organ@plant@water@fire@psychic 14400 10 coins=1@120@coins=90 Lost synthfly,synthfly 6 0
 Monsters/Monster_sakurra diamonds=430 cold@fire@organ 14400 10 coins=1@120@coins=90 Lost sakurra,sakurra 6 0
 
