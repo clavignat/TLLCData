@@ -2148,9 +2148,26 @@ Diane
 Bueno
 Markastuk
 ;
+Monsters/Monster_shrubb_young,Monsters/Monster_shrubb
+Beetz
+Bushy
+Chorine
+Creak
+Emerson
+Gazella
+Iggy
+;
 Monsters/Monster_stogg_rare_undof
 Awckyoolus
 Eyeriss
 Fohtoh
 Geckosaurus
 Knee Yonnn
+;
+Monsters/Monster_rozele
+Fluuuwa
+Perceevinator
+Canolie
+Pigray
+Fuwney
+Cultivara

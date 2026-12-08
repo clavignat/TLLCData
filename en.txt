@@ -1180,6 +1180,8 @@ str_class_Supernatural-r=Supernatural(rare)
 str_class_Celestial=Celestial
 str_class_Celestial-s=Supercelestial
 str_class_Lost=Strayed
+str_class_Organ=Organics
+str_class_Organ-r=Organics(rare)
 str_class_Lost-r=Strayed(rare)
 str_class_Gamma=Gamma
 str_class_Seasonal=Seasonal
@@ -1462,6 +1464,15 @@ Monsters/Monster_blipsqueak_awake_bio=Blipsqueak bio
 
 Monsters/Monster_gob=Gob
 Monsters/Monster_gob_bio=Gob bio
+
+Monsters/Monster_shrubb=Shrubb
+Monsters/Monster_shrubb_bio=Shrubb bio
+
+Monsters/Monster_shrubb_young=Young Shrubb
+Monsters/Monster_shrubb_young_bio=Young Shrubb bio
+
+Monsters/Monster_rozele=Rozele
+Monsters/Monster_rozele_bio=Someone would say the Rozele resembles a different monster, but even if so, it forges its own path, recycling to create new interesting percussion instruments. It also seems these world-friendly beats have attracted a special friend along! These little birds share little in common with monsters, even choosing to go by a specific name, Percival. Creating a nest in a Rozele’s blossom in a jiffy, the new life-long companion tweets along to the beat, bringing flutters of hope to all who hear them, and to the Rozele, who ends up truly content with their choices in life.
 
 #BAY#
 
