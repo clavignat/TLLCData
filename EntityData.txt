@@ -512,7 +512,7 @@ Monsters/Monster_dipster_5_new diamonds=5 dipster-o 1800 10 coins=5@120@coins=60
 Monsters/Monster_dipster_6_new diamonds=5 dipster-o 1800 10 coins=5@120@coins=60 Dipster ,la_new 0 0
 Monsters/Monster_dipster_7_new diamonds=5 dipster-o 1800 10 coins=5@120@coins=60 Dipster ,ti_new 0 0
 
-Monsters/Monster_banjaw diamonds=125 water@fire@bone 43200 25 coins=1@72@coins=260 Natural banjaw,banjaw 4 0
+Monsters/Monster_banjaw diamonds=125 water@fire@bone 43200 25 coins=1@72@coins=260 Magical banjaw,banjaw 4 0
 
 Monsters/Monster_rozele diamonds=125 organ@S2 43200 25 coins=1@72@coins=260 Lost rozele,rozele 4 0
 
