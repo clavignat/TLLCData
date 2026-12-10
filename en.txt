@@ -1474,6 +1474,9 @@ Monsters/Monster_shrubb_young_bio=Young Shrubb bio
 Monsters/Monster_rozele=Rozele
 Monsters/Monster_rozele_bio=Someone would say the Rozele resembles a different monster, but even if so, it forges its own path, recycling to create new interesting percussion instruments. It also seems these world-friendly beats have attracted a special friend along! These little birds share little in common with monsters, even choosing to go by a specific name, Percival. Creating a nest in a Rozele’s blossom in a jiffy, the new life-long companion tweets along to the beat, bringing flutters of hope to all who hear them, and to the Rozele, who ends up truly content with their choices in life.
 
+Monsters/Monster_ziggurab=Ziggurab
+Monsters/Monster_ziggurab_bio=Ziggurab Bio
+
 #BAY#
 
 Monsters/Monster_jawewolf=Jawewolf

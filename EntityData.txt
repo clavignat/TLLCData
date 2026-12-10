@@ -514,13 +514,15 @@ Monsters/Monster_dipster_7_new diamonds=5 dipster-o 1800 10 coins=5@120@coins=60
 
 Monsters/Monster_banjaw diamonds=125 water@fire@bone 43200 25 coins=1@72@coins=260 Magical banjaw,banjaw 4 0
 
-Monsters/Monster_rozele diamonds=125 organ@S2 43200 25 coins=1@72@coins=260 Lost rozele,rozele 4 0
+Monsters/Monster_rozele diamonds=250 organ@S2 43200 25 coins=1@72@coins=260 Lost rozele,rozele 4 0
 
 Monsters/Monster_jawewolf Vortex=1 mythical 72000 30 coins=2@80@coins=260 encased ,Jawewolf 0 0
 Monsters/Monster_stitchekeys Vortex=1 mythical 72000 30 coins=2@80@coins=260 encased ,Stitchekeys 0 0
 Monsters/Monster_skrip Vortex=1 mythical 72000 30 coins=2@80@coins=260 encased ,Skrip 0 0
 Monsters/Monster_sexophone Vortex=1 mythical 72000 30 coins=2@80@coins=260 encased ,Sexophone 0 0
 Monsters/Monster_moldbell Vortex=1 mythical 72000 30 coins=2@80@coins=260 encased ,Moldbell 0 0
+
+Monsters/Monster_ziggurab diamonds=300 earth@cold@fire 43200 25 coins=1@72@coins=260 Natural ziggurab,ziggurab 4 0
 
 Monsters/Monster_deedge_young diamonds=700 water@plant@cold@air 79200 40 coins=1@28@coins=550 Natural deedge,deedge_young 6 0
 Monsters/Monster_clamble_young diamonds=300 earth@plant@cold 43200 25 coins=1@72@coins=260 Natural clamble,clamble_young 4 0
