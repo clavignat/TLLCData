@@ -18,6 +18,7 @@ T-Amongus
 Markusima.msm
 Gallium
 KirbyMaster2005
+Blobby
 
 <Title>str_credits_concept
 Danudaeye
