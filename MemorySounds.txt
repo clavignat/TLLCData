@@ -33,6 +33,7 @@ Monsters/Monster_dandidoo Sounds/Memmory/Monster_dandidoo
 Monsters/Monster_varrow Sounds/Memmory/Monster_varrow
 Monsters/Monster_stoopa Sounds/Memmory/Monster_stoopa
 
+Monsters/Monster_terraurus Sounds/Memmory/Monster_syncopite
 
 Monsters/Monster_jobo Sounds/Memmory/Monster_jobo
 

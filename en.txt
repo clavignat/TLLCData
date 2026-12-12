@@ -1477,6 +1477,9 @@ Monsters/Monster_rozele_bio=Someone would say the Rozele resembles a different m
 Monsters/Monster_ziggurab=Ziggurab
 Monsters/Monster_ziggurab_bio=Ziggurab Bio
 
+Monsters/Monster_terraurus=Terraurus
+Monsters/Monster_terraurus_bio=Terraurus bio
+
 #BAY#
 
 Monsters/Monster_jawewolf=Jawewolf
