@@ -1197,8 +1197,8 @@ str_class_Legendary=Legendary
 str_class_nightmare=Nightmare
 str_class_encased=Encased
 
-str_class_Defic=Defic
-str_class_Hoplet=Hoplets
+str_class_Defic=Deific
+str_class_Hoplet=Hoplet
 str_class_Essential=Essential
 str_class_Essential-r=Essential(rare)
 str_class_Otherworld=Otherworldly
