@@ -3,6 +3,8 @@ WublinStatueBio=This Wublin statue has been carefully crafted by its mysterious 
 
 DipsterBio=Timid in the light, Dipsters make their homes underground. The muffled monster music from above gives Dipsters the courage to rise and join the harmonious melody! ... although it may only be one note at a time. Dipsters are resourceful creatures, and collect natural materials to disguise the entrances to their tunnels. No one knows how far down a Dipster hole goes.
 
+HopletBio=Hoplet bio (the Dipster bio doesn't match this one I KNOW)
+
 MonsterLockedBio=You didn't unlock this one yet. Search the shop.
 
 gamma water pummel name - Wabdabuana (Raw asked tp add that here
@@ -326,19 +328,19 @@ Monsters/Monster_potbelly_rare=Rare Potbelly
 Monsters/Monster_potbelly_rare_bio=Can you spot the Rare Potbelly?... No seriously, those weights are pretty heavy, and it needs a spotter. This monster is focused on self-improvement wherever possible, which sets it apart from the common variety that is more than happy to remain weak and soft.
 
 Monsters/Monster_dipster_1_new=Do
-Monsters/Monster_dipster_1_new_bio=<ref>DipsterBio
+Monsters/Monster_dipster_1_new_bio=<ref>HopletBio
 Monsters/Monster_dipster_2_new=Re
-Monsters/Monster_dipster_2_new_bio=<ref>DipsterBio
+Monsters/Monster_dipster_2_new_bio=<ref>HopletBio
 Monsters/Monster_dipster_3_new=Mi
-Monsters/Monster_dipster_3_new_bio=<ref>DipsterBio
+Monsters/Monster_dipster_3_new_bio=<ref>HopletBio
 Monsters/Monster_dipster_4_new=Fa
-Monsters/Monster_dipster_4_new_bio=<ref>DipsterBio
+Monsters/Monster_dipster_4_new_bio=<ref>HopletBio
 Monsters/Monster_dipster_5_new=Sol
-Monsters/Monster_dipster_5_new_bio=<ref>DipsterBio
+Monsters/Monster_dipster_5_new_bio=<ref>HopletBio
 Monsters/Monster_dipster_6_new=La
-Monsters/Monster_dipster_6_new_bio=<ref>DipsterBio
+Monsters/Monster_dipster_6_new_bio=<ref>HopletBio
 Monsters/Monster_dipster_7_new=Ti
-Monsters/Monster_dipster_7_new_bio=<ref>DipsterBio
+Monsters/Monster_dipster_7_new_bio=<ref>HopletBio
 
 #ADULT OFFICIAL TRIPLES#
 Monsters/Monster_spunge=Spunge
@@ -1194,6 +1196,15 @@ str_class_Mythical-r=Mythical(rare)
 str_class_Legendary=Legendary
 str_class_nightmare=Nightmare
 str_class_encased=Encased
+
+str_class_Defic=Defic
+str_class_Hoplet=Hoplets
+str_class_Essential=Essential
+str_class_Essential-r=Essential(rare)
+str_class_Otherworld=Otherworldly
+str_class_Otherworld-r=Otherworldly(rare)
+str_class_Festive=Festive
+str_class_Festive-r=Festive(rare)
 
 str_teleporter=Symphonic Zeppelin
 str_teleporter2=Zeppelin
