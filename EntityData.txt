@@ -426,6 +426,7 @@ Monsters/Monster_deedge_dream coins=500 nightmare 0 666666 coins=500@120@coins=6
 Monsters/Monster_likho_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/Monster_quibble_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/Monster_stogg_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
+Monsters/Monster_salasine_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/Monster_toejammer_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/Monster_ghazt_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/VOIDCORN_dream coins=500 nightmare 0 150 coins=500@120@coins=60 nightmare , 0 0
