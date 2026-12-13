@@ -1364,6 +1364,9 @@ Monsters/Monster_pummelGM_bio=Wadabuana bio
 
 str_island_Minigame_YapLeap=Yap Leap
 
+str_island_dream=island_demented_dream_ERROR:
+str_island_dream_bio=what the actual fwog
+
 #ARCHAIC DUNES#
 Monsters/Bonapetite=Bona-Petite
 Monsters/Congle=Congle
