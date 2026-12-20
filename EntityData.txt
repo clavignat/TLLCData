@@ -163,6 +163,9 @@ Monsters/Monster_phangler diamonds=500 water@fire 36000 15 coins=1@80@coins=90 N
 Monsters/Monster_bridgit diamonds=750 faerie@earth@fire 36000 30 coins=1@72@coins=260 Magical bridgit,bridgit 6 0
 Monsters/Monster_frondley diamonds=750 psychic@faerie@light 36000 50 coins=1@72@coins=300 Magical frondley,frondley 6 0
 
+Monsters/Monster_cantorell diamonds=750 earth@cold@faerie 36000 50 coins=1@72@coins=300 Magical cantorell,cantorell 6 0
+Monsters/Monster_cantorell_young diamonds=750 earth@cold@faerie 36000 50 coins=1@72@coins=300 Magical cantorell,cantorell_young 6 0
+
 Monsters/Monster_theremind diamonds=80 psychic 14400 10 coins=1@120@coins=90 Magical theremind,theremind 6 0
 Monsters/Monster_theremind_meduza diamonds=10 psychic 14400 10 coins=1@120@coins=90 Magical theremind,theremind 6 0
 

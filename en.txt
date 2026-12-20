@@ -1461,6 +1461,12 @@ Monsters/Monster_ziggurab_bio=Ziggurab Bio
 Monsters/Monster_terraurus=Terraurus
 Monsters/Monster_terraurus_bio=Terraurus bio
 
+Monsters/Monster_cantorell_young=Young Cantorell
+Monsters/Monster_cantorell_young_bio=Young Cantorell bio
+
+Monsters/Monster_cantorell=Cantorell
+Monsters/Monster_cantorell_bio=Cantorell bio
+
 #BAY#
 
 Monsters/Monster_jawewolf=Jawewolf
