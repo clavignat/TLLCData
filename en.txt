@@ -217,9 +217,9 @@ Decoration/Decoration_sign_empty_bio=<ref>SignBio
 Decoration/Decoration_sign_bone_bio=<ref>SignBio
 
 Monsters/Monster_tannout_undof=Tannout
-Monsters/Monster_tannout_undof_bio=Tannout bio
+Monsters/Monster_tannout_undof_bio=If there were ever a contest for the "Ultimate Pseudo-Mimicry-ator," the Tannout would undoubtedly take home the gold! As jarring as it might seem at first glance, Tannouts have never actually lived in the water, nor have they ever dived deeper than two meters. So, why do these pseudo-fish have flippers and gill-like speakers?\nThe truth is, Tannouts are mostly found in fairly damp environments, where rain constantly pours and puddles squelch underfoot. To comfortably survive in such an... "evergreen" habitat, they had to grow these moisture-resistant speakers (along with flippers for stability). As for their iridescent coloration, that’s an entirely separate trait, one that developed not from the climate, but from living on Candy Island! Better yet, these shifting colors reflect the Monster's current mood, mesmerizing all the Island's inhabitants.
 Monsters/Monster_tannout_rare_undof=Rare Tannout
-Monsters/Monster_tannout_rare_undof_bio=Rare Tannout bio
+Monsters/Monster_tannout_rare_undof_bio=Uh-huh, so this time around it's... Aha... Got it.\n\nThe Rare Tannout is, perhaps, the complete opposite of its common cousins. While common Tannouts stick to the surface of the Marshes and rarely wade into ponds deeper than their bellies, the Rare ones spend almost all their time underwater. More advanced speakers and an abundance of fins allow them to boldly swim along the very bottom without fear of losing their colorful skin.\n\nThe Rare Tannout's diet is also worth mentioning. They feed mainly on leaves and sour sweets. This is precisely what caused their "flippers" to become iridescent instead of their bodies.\n\nWait, what?.. I have to mention that too? Ew...\n\nDue to growing two extra arm-like limbs, Rare Tannouts have become much closer to the so-called "Human-esque Monsters," a group that includes the likes of Jodel. If only it were that simple... Because of the unique structure of their feet, these Rare pseudo-fish actually grow fingernails. Sure, they help them navigate the water much better, but the sight itself is, admittedly, rather unpleasant. 
 
 Monsters/Monster_eyesing_undof=Eyesing
 Monsters/Monster_eyesing_undof_bio=The wonderful Eyesing is merely the icing on the cake for their great debut on Candy Island! The Eyesing creates soft hums and moans to create a nice tune for the monsters of the same island of sweets. They're a large monster that shares no simularities to any other monsters on the island no matter what anyone might tell you. Eyesing, however, likes to stand alone with few monsters around it, yet can bare being around others of its kind you mostly see them alone and thriving! Please be gentle with the icing giant as the frosting on its head protects its sweet jelly brain similar to that of a Floodbud, the icing is this though so be careful!
@@ -299,7 +299,7 @@ Monsters/Monster_sakurra=Sakurra
 Monsters/Monster_sakurra_bio=Is that a Bowgart? Here? No- it’s the Sakurra! Often confused for a Bowgart, the Sakurra is actually a distant cousin of the Bowgart! Unlike the Bowgart, however, the Sakurra doesn’t produce its own instrument. Instead, it hand-crafts it from the highest quality trees that are able to grow on such a horrendous landscape.
 
 Monsters/Monster_hyehehe=Hyehehe
-Monsters/Monster_hyehehe_bio=Hyehehe bio
+Monsters/Monster_hyehehe_bio=Hyehehehehe! Remember our tricky pal yet? Well, fortunately for us, the adult Hyehehe still keeps it's optimism to the best like the Youngling! It's still always armed for new ideas, tricks, and laughs. Same can't be said for safety, but eh, does this prankster care about it? Not really. So be careful; if you see a wallet on the road that's connected to a rope, don't even TRY to grab it. It's likely Hyehehe's tricks to get you upside down!... Despite all this, it still likes to joke. Why do Thumpies like to thump? Because they're dump (pun intended)! Hyehehehehehehe...
 
 Monsters/Monster_floogull=Floogull
 Monsters/Monster_floogull_bio=An excellent tracker, the Floogull is swift and nimble on its six powerful legs. A Floogull can invariably be found amongst any intrepid crew of adventurers.
@@ -1419,7 +1419,7 @@ Monsters/Monster_ziggurab_young=Young Ziggurab
 Monsters/Monster_ziggurab_young_bio=Young Ziggurab Bio
 
 Monsters/Monster_hyehehe_young=Young Hyehehe
-Monsters/Monster_hyehehe_young_bio=Young Hyehehe Bio
+Monsters/Monster_hyehehe_young_bio=No tale has to be funnier than "The Tale of Hyehehe". Never heard of it? Well then, we shall say it short: When you (somehow) slip on a banana peel and hear some annoying laughs somewhere near, that must be the Young Hyehehe's job. It's the Prankster #1 of the Monster World (maybe after Hoola). It's always armed for any new ideas (and for laughs), even if the next prank is not the safest. If not doing any pranks, these little creatures like to crack up some jokes. Why'd a Toe Jammer prefer not to jump? Because it's toe-fully afraid to turn into jam! Hyeheheheh...
 
 Monsters/Monster_shellbeat_young=Young Shellbeat
 Monsters/Monster_shellbeat_young_bio=Young Shellbeat Bio
