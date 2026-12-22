@@ -2189,3 +2189,13 @@ Sinkopa
 Talon
 Torsten
 Wystan
+;
+Monsters/Monster_strombonin,Monsters/Monster_strombonin_young
+Ahdache
+Bifrons
+Herklot
+Ishyy
+Junghuhn
+Mekrani
+Ryooz
+Saakye

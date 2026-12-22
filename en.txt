@@ -1465,5 +1465,8 @@ Monsters/Monster_cantorell_young_bio=Young Cantorell bio
 Monsters/Monster_cantorell=Cantorell
 Monsters/Monster_cantorell_bio=Cantorell bio
 
+Monsters/Monster_strombonin=Strombonin
+Monsters/Monster_strombonin_bio=Strombonin bio
+
 Monsters/Monster_maxillaphone=Maxillaphone
 Monsters/Monster_maxillaphone_bio=What... is that? A screw, a peanut looking creature- what’s next, it plays all sorts of bells and xylophones? Well yes. Maxillaphones are a symbiotic relationship between 2 different creatures, one with nowhere to stay and play its music, the other with an empty place deep inside, though how such a tragedy occurred is unknown. Either way, through their deep kinship they have all but merged into one, and they play happily together no matter what! The little one even installed some screws to keep its buddy’s hinge working smoothly!
