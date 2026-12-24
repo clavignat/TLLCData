@@ -503,6 +503,8 @@ Monsters/Monster_synthfly diamonds=430 organ@plant@water@fire@psychic 14400 10 c
 Monsters/Monster_sakurra diamonds=430 cold@fire@organ 14400 10 coins=1@120@coins=90 Lost sakurra,sakurra 6 0
 Monsters/Monster_maxillaphone diamonds=430 water@bone@organ 14400 10 coins=1@120@coins=90 Lost maxilla,maxilla 6 0
 
+Monsters/Monster_sah diamonds=240 organ@mech 28800 15 coins=1@80@coins=90 Lost sah,sah 4 0
+
 Monsters/Monster_banno_new diamonds=100 air@water@faerie 46800 30 coins=1@72@coins=260 Magical banno,banno 6 0
 
 Monsters/Monster_hyehehe diamonds=630 mythical 28800 30 coins=2@60@coins=120 Mythical hyehehe,hyehehe 6 0

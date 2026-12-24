@@ -124,6 +124,9 @@ Monsters/Monster_cybop_bio=For a Monster famous for trying to steal spare body p
 Monsters/Monster_quibble_rare=Rare Quibble
 Monsters/Monster_quibble_rare_bio=Some Quibbles flat out refuse to grow up - in fact, it's one of the few things the two heads can agree upon. Rare Quibbles, who naturally retain the short, stout beaks of their youth, really commit: they preen their crests into radical feather-dos and never replace the colorful keyboards they played as hatchlings. They do need to use beak extenders to reach the rocks... but whatever, man. Still totally hardcore.
 
+Monsters/Monster_sah=SauHyre
+Monsters/Monster_sah_bio=Sah Demands A Banana Split
+
 str_island_composer=Tunesmith Island
 str_island_temmie=Temmie Village
 str_island_Credits=Credits
