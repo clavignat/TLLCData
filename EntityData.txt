@@ -105,6 +105,7 @@ Monsters/Monster_drummidary_young diamonds=1500 fire@plant@cold@air@earth 130800
 Monsters/Monster_shrubb_young diamonds=150 plant@earth 28800 3 coins=1@80@coins=100 Natural shrubb_young,shrubb_young 4 0
 
 Monsters/Monster_gloptic diamonds=1000 psychic@water@fire@plant 115200 30 coins=15@60@coins=25207 Magical gloptic,gloptic 0 0
+Monsters/Monster_yool diamonds=1000 S1 43200 25 coins=1@28@coins=400 Seasonal yool,yool 10 0
 
 Monsters/Monster_punkleton_young diamonds=1000 S0 43200 25 coins=1@28@coins=400 Seasonal punkleton,punkleton_young 10 0
 Monsters/Monster_yool_young diamonds=1000 S1 43200 25 coins=1@28@coins=400 Seasonal yool,yool_young 10 0
