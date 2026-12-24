@@ -1365,6 +1365,9 @@ str_island_Minigame_YapLeap=Yap Leap
 str_island_dream=island_demented_dream_ERROR:
 str_island_dream_bio=what the actual fwog
 
+Monsters/Monster_buzzinga=Buzzinga
+Monsters/Monster_buzzinga_bio=All Mythicals have something in common - their very existence has been questioned and doubted throughout Monster World history. The Buzzinga is one such example, whose constant flitting about the various dimensions of the multiverse make it feel like little more than myth. However, it has a pretty good excuse: this Monster acts as a pollinator for the flowers of the Stablo Mjehurica World Tree! Tapping into its family's ability to open supersonic interdimensional highways, it collects the tree's nectar and contributes to the formation of whole new realities. When it's interested in settling down for a while, the Buzzinga finds respite in the scorching heat of the remains of the living core where this universe has its beginning all those eons ago.
+
 #ARCHAIC DUNES#
 Monsters/Bonapetite=Bona-Petite
 Monsters/Congle=Congle
