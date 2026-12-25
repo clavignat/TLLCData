@@ -117,6 +117,9 @@ Monsters/Monster_boskus_young diamonds=200 cold@fire 14400 2 coins=1@120@coins=9
 
 Monsters/Monster_reedling_young_singer diamonds=600 air@plant@earth 43200 25 coins=1@72@coins=260 Natural reedling,reedling_young 4 0
 
+Monsters/Monster_whimmzies_young_singer diamonds=800 fire@faerie 43200 25 coins=1@72@coins=260 Magical whimmzies,whimmzies_young 4 0
+Monsters/Monster_whimmzies_young diamonds=200 fire@faerie 43200 25 coins=1@72@coins=260 Magical whimmzies,whimmzies_young 4 0
+
 Monsters/Monster_fluoress coins=400 light 14400 10 coins=1@120@coins=90 Magical fluoress,fluoress 6 0
 Monsters/Monster_rootitoot diamonds=70 water@fire@plant 43200 25 coins=1@72@coins=260 Natural rootitoot,rootitoot 4 0
 

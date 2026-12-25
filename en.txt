@@ -506,6 +506,9 @@ Monsters/Special/Monster_melochness_bio=Born from the Enchanted Ponds in the Dee
 Monsters/Monster_reedling_young_singer=<ref>Monsters/Monster_reedling_young
 Monsters/Monster_reedling_young_singer_bio=<ref>Monsters/Monster_reedling_young_bio
 
+Monsters/Monster_whimmzies_young_singer=<ref>Monsters/Monster_whimmzies_young
+Monsters/Monster_whimmzies_young_singer_bio=<ref>Monsters/Monster_whimmzies_young_bio
+
 Monsters/Knott_1=Knottshurr Tree
 Monsters/Knott_1_bio=This creature, despite not looking sylvan, is an ent. It's the next point in evolution of the Surr trees, conifers found across the island. Its bark is almost pertified and impenetrable by most of the vermins and predators. Yet a particular species of "Plantcarver nymph" have developed strong teeth that can gnaw away the stone bark and settle inside of the everblue. The tree's bark is extremely resonant from the inside. Allowing nymths to sing while inside and resonate a deep-throated, ear-piercing sound. The holes carved away by the nymphs resemble a face to scare away unwanted guests and attend on the yearly spooktackle decoration contest.
 Monsters/Knott_2=Bay
@@ -1375,6 +1378,9 @@ str_island_Minigame_YapLeap=Yap Leap
 
 str_island_dream=island_demented_dream_ERROR:
 str_island_dream_bio=what the actual fwog
+
+Monsters/Monster_whimmzies_young=Young Wimmzies
+Monsters/Monster_whimmzies_young_bio=Young Wimmzies bio
 
 Monsters/Monster_buzzinga=Buzzinga
 Monsters/Monster_buzzinga_bio=All Mythicals have something in common - their very existence has been questioned and doubted throughout Monster World history. The Buzzinga is one such example, whose constant flitting about the various dimensions of the multiverse make it feel like little more than myth. However, it has a pretty good excuse: this Monster acts as a pollinator for the flowers of the Stablo Mjehurica World Tree! Tapping into its family's ability to open supersonic interdimensional highways, it collects the tree's nectar and contributes to the formation of whole new realities. When it's interested in settling down for a while, the Buzzinga finds respite in the scorching heat of the remains of the living core where this universe has its beginning all those eons ago.

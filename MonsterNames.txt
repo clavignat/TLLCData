@@ -2207,3 +2207,12 @@ Seesaw
 Whir
 Peepers
 Ripcut
+;
+Monsters/Monster_whimmzies_young,Monsters/Monster_whimmzies_young_singer,Monsters/Whimmzies
+Buoyaunt
+Cyoomula
+Ephervess
+Misty
+Nimbobo
+Patchquirk
+QuarristHer
