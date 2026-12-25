@@ -166,11 +166,14 @@ Monsters/Monster_cybop_young
 Monsters/Monster_boskus_young
 Monsters/Monster_maw_young
 Monsters/Monster_quibble_young
+Monsters/Monster_shrubb_young
 Monsters/Monster_stogg_young
 Monsters/Monster_phangler_young
+Monsters/Monster_whimmzies_young
 Monsters/Monster_osstax_young
 Monsters/Monster_knucklehead_young
 Monsters/Monster_rootitoot_young
+Monsters/Monster_cantorell_young
 Monsters/Monster_spunge_young
 Monsters/Monster_trox_young
 Monsters/Monster_reedling_young
@@ -209,6 +212,7 @@ Monsters/Monster_light
 Monsters/Monster_bone
 Monsters/Monster_psychic
 Monsters/Monster_faerie
+Monsters/Monster_terraurus Vortex=10
 -
 decorations:
 Decoration/Decoration_test
@@ -297,6 +301,7 @@ Monsters/Knott_7
 Monsters/Knott_8
 Monsters/Knott_9
 Monsters/Knott_10
+Monsters/Knott_11
 Monsters/Knott_special
 -
 monster_rares:
@@ -413,15 +418,22 @@ Monsters/Monster_boskus
 Monsters/Monster_cybop
 Monsters/Monster_denchuhs
 Monsters/Monster_clamble
+Monsters/Monster_ziggurab
+Monsters/Monster_banjaw Vortex=3
 Monsters/Monster_shellbeat
 Monsters/Monster_cranile Vortex=2
-Monsters/Monster_synthfly Vortex=1
+Monsters/Monster_synthfly
 Monsters/Monster_sakurra
+Monsters/Monster_rozele
+Monsters/Monster_maxillaphone
+Monsters/Monster_gloptic
 Monsters/Monster_schmoochle
 Monsters/Monster_plixie diamonds=5000
 Monsters/Monster_reebro
 Monsters/Monster_wheezel
 Monsters/Monster_knurv
+Monsters/Monster_blipsqueak
+Monsters/Monster_sah Vortex=5
 -
 decorations:
 Decoration/Decoration_test
@@ -587,6 +599,7 @@ Monsters/Monster_sox_meduza
 Monsters/Monster_pummel_meduza
 Monsters/Monster_pongping_meduza
 Monsters/Monster_whimstlop_meduza
+Monsters/Monster_shrubb
 Monsters/Monster_meduza
 -
 decorations:
@@ -822,6 +835,7 @@ monster_rares:
 Monsters/Monster_gumtromp_rare
 Monsters/Monster_noggin_rare_undof
 Monsters/Monster_kayna_rare_undof
+Monsters/Monster_stogg_rare_undof
 Monsters/Monster_knife_rare
 Monsters/Monster_sprinklate_rare
 Monsters/Monster_keytrus_rare
@@ -1020,9 +1034,13 @@ Decoration/Decoration_sign_water
 ;
 TI
 monsters:
+Monsters/Monster_clackula diamonds=200
 Monsters/Monster_quibble diamonds=400
 Monsters/Monster_oaktopus diamonds=400
 Monsters/Monster_reedling_young_singer
+Monsters/Monster_whimmzies_young_singer
+Monsters/Monster_bowgart Vortex=3
+Monsters/Monster_strombonin Vortex=5
 Monsters/Monster_loodvigg
 Monsters/Monster_spurrit Vortex=10
 -
@@ -1113,13 +1131,8 @@ Monsters/VOIDCORN_dream diamonds=666
 structures:
 Structures/Structure_jukebox_dream
 -
-monsters2:
-Monsters/Monster_mammott_dream
-Monsters/Monster_toejammer_dream
-Monsters/Monster_likho_dream
-Monsters/Monster_stogg_dream
-Monsters/Monster_quibble_dream
-Monsters/Monster_deedge_dream
+monster_replacement:
+Monsters/Monster_salasine_dream Vortex=2
 ;
 GM
 monsters:
@@ -1129,6 +1142,7 @@ Monsters/Monster_quibbleGM
 Monsters/Monster_tabicrab
 Monsters/Monster_tweedleGM
 Monsters/Monster_nogginGM
+Monsters/Monster_pummelGM Vortex=3
 Monsters/Monster_fwogGM Vortex=2
 -
 decorations:

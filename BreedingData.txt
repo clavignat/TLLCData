@@ -98,6 +98,15 @@ Monsters/Monster_whimstlop=Monsters/Monster_handmond+Monsters/Monster_cybop 40
 
 Monsters/Monster_sakurra=Monsters/Monster_handmond+Monsters/Monster_boskus 45
 Monsters/Monster_sakurra=Monsters/Monster_handmond_new+Monsters/Monster_boskus 45
+
+Monsters/Monster_synthfly=Monsters/Monster_handmond+Monsters/Monster_gloptic 15
+Monsters/Monster_synthfly=Monsters/Monster_handmond_new+Monsters/Monster_gloptic 15
+
+Monsters/Monster_maxillaphone=Monsters/Monster_handmond+Monsters/Monster_denchuhs 40
+Monsters/Monster_maxillaphone=Monsters/Monster_handmond_new+Monsters/Monster_denchuhs 40
+
+Monsters/Monster_rozele=Monsters/Monster_handmond+Monsters/Monster_schmoochle 25
+Monsters/Monster_rozele=Monsters/Monster_handmond_new+Monsters/Monster_schmoochle 25
 ;
 Candy:
 Monsters/Monster_toejammer_undof 85
@@ -109,6 +118,7 @@ Monsters/Monster_fwog_undof 70
 Monsters/Monster_thrumble_undof 30
 Monsters/Monster_phangler_undof 40
 Monsters/Monster_stogg_undof 40
+Monsters/Monster_stogg_rare_undof 40 _rare
 Monsters/Monster_gumtromp 70
 Monsters/Monster_gumtromp_rare 70 _rare
 Monsters/Monster_keytrus 25
