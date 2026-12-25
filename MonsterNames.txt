@@ -2216,3 +2216,10 @@ Misty
 Nimbobo
 Patchquirk
 QuarristHer
+;
+Monsters/Monster_terraurus
+Jadehorn
+Taurust
+Sodstomp
+Malachite
+Sir Loin
