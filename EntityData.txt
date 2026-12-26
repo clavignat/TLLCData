@@ -43,6 +43,7 @@ Monsters/Monster_fwogGM diamonds=1000 water-g 72000 30 coins=2@80@coins=180 Gamm
 Monsters/Monster_quibbleGM diamonds=2000 water-g 72000 30 coins=2@80@coins=180 Gamma quibbleGM,quibbleGM 0 0
 Monsters/Monster_tabicrab diamonds=2000 water-g 72000 30 coins=2@80@coins=180 Gamma tabicrab,tabicrab 0 0
 Monsters/Monster_pummelGM diamonds=3000 water-g 72000 30 coins=2@80@coins=180 Gamma pummelGM,pummelGM 0 0
+Monsters/Monster_oaktopusGM diamonds=2000 water-g 72000 30 coins=2@80@coins=180 Gamma oaktopusGM,oaktopusGM 0 0
 
 Monsters/Monster_mammott coins=400 cold 300 5 coins=1@120@coins=60 Natural mammott,mammott 0 0
 
